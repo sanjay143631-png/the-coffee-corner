@@ -41,8 +41,8 @@ This project is developed as part of a college project to demonstrate website de
 ## Project Name
 The Coffee Corner
 
-## Author
-Your Name
+## Auther
+Sanjay 
 
 ## License
 This project is created for educational purposes.
